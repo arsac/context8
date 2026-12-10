@@ -33,7 +33,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
       # Simple (non-manifest) mode: release-as is honored here, whereas manifest
       # mode ignores it in favor of the manifest/config files.
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5
         with:
           token: ${{ steps.app-token.outputs.token }}
           release-type: node
